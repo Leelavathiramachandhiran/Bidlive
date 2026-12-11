@@ -1,10 +1,5 @@
-# BIDLIVE — Whatnot-inspired clickable prototype
+# BIDLIVE 
 
-A frontend-only live shopping and auction prototype built with React, Vite, Tailwind CSS v4, and Lucide React.
-
-## Requirements
-- Node.js 18.18+ (Node 20+ recommended)
-- npm
 
 ## Run locally
 
