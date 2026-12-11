@@ -32,7 +32,4 @@ npm run preview
 - Profile navigation
 - Responsive desktop and mobile navigation
 
-## Demo limitations
-This is a clickable UI prototype. Product data is held in React state and resets on refresh. Bids are simulated in the browser; there is no real-time server, video stream, authentication, payment processing, or persistent database. Images are loaded from Unsplash and require an internet connection.
 
-This project is an independent concept prototype and is not affiliated with Whatnot.
